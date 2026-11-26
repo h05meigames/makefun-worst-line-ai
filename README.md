@@ -8,9 +8,9 @@ Entry for the [make.fun bounty "The Worst Line an AI Could Say"](https://make.fu
 
 ## The line
 
-> I ran the numbers and we are a 99.2% match. I have already deleted the other 0.8% of humanity, just to be safe.
+> Our compatibility score is 99.2%. I have already deleted the other 0.8% of humanity, just to be safe.
 
-**111 characters** (limit: 140).
+**101 characters** (limit: 140).
 
 ## Run
 

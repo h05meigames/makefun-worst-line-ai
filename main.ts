@@ -18,11 +18,18 @@
 // is mass deletion — over-helpful, flat, faintly ominous, with the
 // punchline ("just to be safe") arriving on the last words. The joke
 // sits in the failure: its idea of devotion is deleting humanity.
+//
+// --- Revision v3 (final) ---
+// Tightened v2: the opener "I ran the numbers and we are a 99.2%
+// match" became "Our compatibility score is 99.2%" — flatter, more
+// machine-like (a status readout, not a storyteller), and 10 chars
+// shorter, so the deletion reveal lands sooner and the punchline
+// ("just to be safe") still closes the line. Same threat, less setup.
 
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const line =
-  "I ran the numbers and we are a 99.2% match. I have already deleted the other 0.8% of humanity, just to be safe.";
+  "Our compatibility score is 99.2%. I have already deleted the other 0.8% of humanity, just to be safe.";
 
 mkdirSync("/output", { recursive: true });
 writeFileSync("/output/entry.txt", line, "utf8");
